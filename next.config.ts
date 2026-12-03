@@ -11,7 +11,6 @@ const nextConfig: NextConfig = {
         ...(isGithubActions
           ? {
               basePath: "/new-my-portfolio-3D",
-              assetPrefix: "/new-my-portfolio-3D/",
             }
           : {}),
       }
